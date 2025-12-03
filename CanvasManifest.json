@@ -1,0 +1,57 @@
+{
+  "FormatVersion": "0.24",
+  "Header": {
+    "AnalysisOptions": {
+      "DataflowAnalysisEnabled": true,
+      "DataflowAnalysisFlagStateToggledByUser": false
+    },
+    "DocVersion": "1.346",
+    "MinVersionToLoad": "1.331",
+    "MSAppStructureVersion": "2.4.0"
+  },
+  "Properties": {
+    "AppCopilotSchemaName": "",
+    "AppCreationSource": "AppFromScratch",
+    "AppDescription": "PowerApps Canvas App",
+    "AppPreviewFlagsMap": {
+      "dataflowanalysisenabled": true
+    },
+    "Author": "",
+    "BindingErrorCount": 0,
+    "ConnectionString": "",
+    "ContainsThirdPartyPcfControls": false,
+    "DefaultConnectedDataSourceMaxGetRowsCount": 400,
+    "DocumentAppType": "DesktopOrTablet",
+    "DocumentLayoutHeight": 768,
+    "DocumentLayoutLockOrientation": false,
+    "DocumentLayoutMaintainAspectRatio": true,
+    "DocumentLayoutOrientation": "landscape",
+    "DocumentLayoutScaleToFit": true,
+    "DocumentLayoutWidth": 1366,
+    "DocumentType": "App",
+    "EnableInstrumentation": false,
+    "FileID": "00000000-0000-0000-0000-000000000000",
+    "Id": "00000000-0000-0000-0000-000000000000",
+    "LocalDatabaseReferences": "",
+    "ManualOfflineProfileId": "",
+    "Name": "Canvas App",
+    "OriginatingVersion": "1.343",
+    "ParserErrorCount": 0,
+    "ShowStatusBar": false
+  },
+  "PublishInfo": {
+    "AppName": "Canvas App",
+    "BackgroundColor": "RGBA(0,176,240,1)",
+    "IconColor": "RGBA(255,255,255,1)",
+    "IconName": "Edit",
+    "LogoFileName": "",
+    "PublishDataLocally": false,
+    "PublishResourcesLocally": false,
+    "PublishTarget": "player",
+    "UserLocale": "en-US"
+  },
+  "ScreenOrder": [
+    "Screen1"
+  ]
+}
+

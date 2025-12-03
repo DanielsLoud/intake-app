@@ -1,0 +1,4 @@
+Screen1 As screen:
+    Fill: =RGBA(245, 245, 245, 1)
+    LoadingSpinnerColor: =App.Theme.Colors.Primary
+

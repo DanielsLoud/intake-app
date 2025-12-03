@@ -1,0 +1,39 @@
+# PowerApps Canvas App
+*.msapp
+*.msapp.bak
+
+# Editor State (can be regenerated)
+Src/EditorState/
+Other/Src/_EditorState.pa.yaml
+
+# Entropy checksums (regenerated on pack)
+Entropy/checksum.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+pac-log.txt
+
+# Temporary files
+*.tmp
+*.temp
+test-*.msapp
+
+# Node modules (if any)
+node_modules/
+
+# Build outputs
+dist/
+build/
+
